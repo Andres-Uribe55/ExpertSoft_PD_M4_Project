@@ -1,0 +1,109 @@
+{
+  "info": {
+    "name": "ExpertSoft PD M4 API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "b2cb2d5a-0000-4000-b000-000000000000"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3001/api/health"
+      }
+    },
+    {
+      "name": "Customers",
+      "item": [
+        {
+          "name": "List",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3001/api/customers"
+          }
+        },
+        {
+          "name": "Get by id",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3001/api/customers/1"
+          }
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"first_name\": \"Ana\", \"last_name\": \"Rojas\", \"document_number\": \"CC123\", \"email\": \"ana@ex.com\", \"phone\": \"300\"}"
+            },
+            "url": "http://localhost:3001/api/customers"
+          }
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"first_name\": \"Ana\", \"last_name\": \"Rojas\", \"document_number\": \"CC123\", \"email\": \"ana@ex.com\", \"phone\": \"301\"}"
+            },
+            "url": "http://localhost:3001/api/customers/1"
+          }
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:3001/api/customers/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "item": [
+        {
+          "name": "Total paid by customer",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3001/api/reports/total-paid-by-customer"
+          }
+        },
+        {
+          "name": "Pending invoices",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3001/api/reports/pending-invoices"
+          }
+        },
+        {
+          "name": "Transactions by platform (Nequi)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3001/api/reports/transactions-by-platform/Nequi"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bulk Load (local CSV)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:3001/api/bulk-load/customers"
+      }
+    }
+  ]
+}

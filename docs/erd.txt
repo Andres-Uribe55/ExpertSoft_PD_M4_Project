@@ -1,0 +1,13 @@
+Entities (tables) and relationships (3NF oriented):
+
+- customers (customer_id PK, first_name, last_name, document_number UNIQUE, email UNIQUE, phone)
+
+- invoices (invoice_id PK, customer_id FK->customers, issue_date, due_date, currency, total_amount)
+
+- payment_platforms (platform_id PK, platform_name UNIQUE)  -- e.g., Nequi, Daviplata
+
+- transactions (transaction_id PK, platform_id FK->payment_platforms, transaction_ref UNIQUE, transaction_date, amount, currency, note)
+
+- invoice_payments (invoice_payment_id PK, invoice_id FK->invoices, transaction_id FK->transactions, applied_amount)
+
+  * A transaction may pay multiple invoices; an invoice may be paid by multiple transactions.

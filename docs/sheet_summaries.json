@@ -1,0 +1,39 @@
+{
+  "Sheet1": {
+    "rows": 100,
+    "columns": [
+"ID de la Transacción",
+"Fecha y Hora de la Transacción",
+"Monto de la Transacción",
+"Estado de la Transacción",
+"Tipo de Transacción",
+"Nombre del Cliente",
+"Número de Identificación",
+"Dirección",
+"Teléfono",
+"Correo Electrónico",
+"Plataforma Utilizada",
+"Número de Factura",
+"Periodo de Facturación",
+"Monto Facturado",
+"Monto Pagado"
+    ],
+"null_counts": {
+"ID de la Transacción": 0,
+"Fecha y Hora de la Transacción": 0,
+"Monto de la Transacción": 0,
+"Estado de la Transacción": 0,
+"Tipo de Transacción": 0,
+"Nombre del Cliente": 0,
+"Número de Identificación": 0,
+"Dirección": 0,
+"Teléfono": 0,
+"Correo Electrónico": 0,
+"Plataforma Utilizada": 0,
+"Número de Factura": 0,
+"Periodo de Facturación": 0,
+"Monto Facturado": 0,
+"Monto Pagado": 0
+    }
+  }
+}
